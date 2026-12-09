@@ -1,0 +1,64 @@
+a<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card Layout</title>
+    <style>
+      .card {
+        width: 300px;
+        padding: 20px;
+        border: 2px solid gray;
+        border-radius: 30px;
+        margin: 20px auto;
+        box-shadow: 2px 2px 20px;
+        background-color: white;
+        font-family: sans-serif;
+      }
+      .card img {
+        width: 100%;
+        border-radius: 10px;
+      }
+      .card p {
+        font-size: 14px;
+      }
+      button {
+        width: 100%;
+        padding: 20px;
+        border-radius: 20px;
+        font-size: 20px;
+        font-weight: bold;
+        background-color: #575555;
+        color: white;
+      }
+      #title{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      #price{
+        margin-right: 10px;
+        font-size: 18px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+      <div class="card">
+          <img
+            src="https://a1techdeals.com/_next/image?url=https%3A%2F%2Fcdn.a1tech.deals%2Fproducts%2FA1T-D1T3Z76ZQL%2F20261012_0_e39e0099.jpg&w=1200&q=75"
+            alt="Sample Image"/>
+          <div id="title">
+            <h2>pokemone cards</h2>
+            <p id="price">$78</p>
+          </div>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Hic nostrum
+            beatae id! Maxime libero recusandae ea quae beatae dolor ex molestias
+            nesciunt dolorum, quos dicta commodi aliquid cupiditate, inventore
+            voluptatibus?
+          </p>
+          <button>Buy</button>
+      </div>
+  </body>
+</html>
